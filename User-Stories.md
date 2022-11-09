@@ -1,0 +1,67 @@
+## 1. Signup
+  * As a potential new user, I expect that I can register for the website by clicking a button that says 'Signup'
+    * The signup modal pops up and I can enter my credentials
+    * When I click the 'Signup' button on the modal, I get redirected to the home page
+    * If I don't enter proper credential, I expect to see error messages telling me what went wrong
+
+## 2. Login
+  * As a registered user, I expect that I can enter my credentials in the login modal and click 'Login' and log in to my account
+  * If I make a mistake entering my credentials in the login modal, I expect to see error messages telling me what I did wrong
+
+## 3. DEMO user
+  * The DEMO user login let's me try the full functionality of the site before I commit to creating my own account
+
+## 4. Logout
+  * As a registered user, I expect to click the 'Logout' button in the navbar to end my session
+
+## 5. Images
+  * ### **Create**
+    * As a user, I can create a new image with a caption
+  * Acceptance criteria:
+    * Requires me to be logged in
+    * I expect to click a 'Create' button, which redirects me to a new-image modal
+    * A 'Create' button on the new-image modal redirects me to the home page where I can see my new image
+  * ### **Read**
+    * As a user, I can see my images and captions
+  * Acceptance criteria:
+    * Requires me to be logged in
+    * I expect to click a 'Profile' button to see only my images
+    * Clicking the 'Home' button let's me see all of the images from the people I follow, including mine
+  * ### **Update**
+    * As a user, I can edit my images and captions
+  * Acceptance Criteria:
+    * Requires me to be logged in
+    * I expect to click an 'Edit' button that opens a modal where I can edit my image and/or caption
+    * Clicking a 'Submit' button takes me back to the home page where I can see my edited image
+  * ### **Delete**
+    * As a user, I expect that I can delete any image I have shared
+  * Acceptance criteria:
+    * Requires me to be logged in
+    * I expect to click a 'Delete' button
+    * I expect to see a modal asking to verify the delete
+    * The image should no longer appear in the home page or my list of images
+## 6. Comments
+* ### **Create**
+    * As a user, I can create a new comment on any image
+  * Acceptance criteria:
+    * Requires me to be logged in
+    * I expect to click a 'Comment' button, which redirects me to a new-comment modal
+    * A 'Comment' or 'Submit' button on the new-comment modal redirects me to the home page where I can see the image with my comment
+  * ### **Read**
+    * As a user, I can see my comments along with anyone else's comments on the image
+  * Acceptance criteria:
+    * Requires me to be logged in
+    * I expect to click a 'Profile' button then a 'Comments' button to see only my comments
+  * ### **Update**
+    * As a user, I can edit my comments
+  * Acceptance Criteria:
+    * Requires me to be logged in
+    * I expect to click an 'Edit' button that opens a modal where I can edit my comment
+    * Clicking a 'Submit' button takes me back to the page where I can see the image with my comment
+  * ### **Delete**
+    * As a user, I expect that I can delete any comment I made
+  * Acceptance criteria:
+    * Requires me to be logged in
+    * I expect to click a 'Delete' button
+    * I expect to see a modal asking to verify the delete of the comment
+    * The comment should no longer appear on the image
