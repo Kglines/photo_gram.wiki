@@ -65,3 +65,21 @@
     * I expect to click a 'Delete' button
     * I expect to see a modal asking to verify the delete of the comment
     * The comment should no longer appear on the image
+## 7. Likes
+* ### **Create**
+    * As a user, I can like any image that I see in my feed
+  * Acceptance criteria:
+    * Requires me to be logged in
+    * I expect to click a 'Like' button
+    * The 'Like' button lights up (turns red) to let me know that I liked the image
+  * ### **Read**
+    * As a user, I can see that I liked an image
+  * Acceptance criteria:
+    * Requires me to be logged in
+    * I expect to see the total number of likes increment when I click 'Like'
+  * ### **Update/Delete**
+    * As a user, I can edit/delete my likes
+  * Acceptance Criteria:
+    * Requires me to be logged in
+    * I expect to click an 'Like' button to 'unlike' an image I once liked
+    * I expect to see the button return to normal and the like total to decrement by one
