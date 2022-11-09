@@ -83,3 +83,23 @@
     * Requires me to be logged in
     * I expect to click an 'Like' button to 'unlike' an image I once liked
     * I expect to see the button return to normal and the like total to decrement by one
+## 7. Follows
+* ### **Create**
+    * As a user, I can add people to follow
+  * Acceptance criteria:
+    * Requires me to be logged in
+    * I can click a link to someone else's profile page
+    * I expect to click a 'Follow' button
+    * I can now see that person's images in my feed
+  * ### **Read**
+    * As a user, I can see images of people I follow on my home page
+  * Acceptance criteria:
+    * Requires me to be logged in
+    * I expect to see the images of people I follow and I can click on the image to see details, comments, make comments, etc.
+  * ### **Update/Delete**
+    * As a user, I can unfollow someone I previously followed
+  * Acceptance Criteria:
+    * Requires me to be logged in
+    * I can click a person's name and go to their profile page
+    * I expect to click an 'unfollow' button to unfollow them
+    * I expect to see the button light up and says 'Follow' in case I change my mind again
