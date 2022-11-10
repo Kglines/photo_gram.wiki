@@ -31,69 +31,9 @@ All endpoint that require authentication and the current user does not have the 
         "message" : "Forbidden",
         "statusCode" : 403
       }
-***
-### Log In A User
 
-***
-
-Logs in a current user with valid credentials and return the current user's information.
-  * **Require Authentication**: false
-  * **Request**
-    * **Method**: POST
-    * **URL**: /login
-    * **Headers**:
-      * Content-Type: application/json
-    * **Body**:
-      {
-        "email": "Demo@aa.io",
-        "password": "password"
-      }
-  * **Successful Response**
-    * **Status Code**: 200
-    * **Headers**:
-      * Content-Type: application/json
-    * **Body**:
-      {
-        "id": 1,
-        "firstName": "Demo",
-        "lastName": "Lition",
-        "email": "Demo@aa.io",
-        "username": "Demo_lition",
-      }
-  * **Error Response**: Invalid credentials
-
-    * **Status Code**: 401
-
-    * **Headers**:
-
-      * Content-Type: application/json
-
-    ***Body**:
-
-      {
-        "message": "Invalid credentials",
-        "statusCode": 401
-      } 
-  * **Error response**: Body validation errors
-
-    * **Status Code**: 400
-
-    * **Headers**:
-
-      * Content-Type: application/json
-    * **Body**:
-
-      {
-        "message": "Validation error",
-        "statusCode": 400,
-        "errors": {
-          "email": "Email is required",
-          "password": "Password is required"
-        }
-      }
 ***
 ### Sign Up a User
-
 ***
 
 Creates a new user, logs them in as the current user, and returns the current user's information.
@@ -163,9 +103,69 @@ Creates a new user, logs them in as the current user, and returns the current us
           "lastName": "Last Name is required"
         }
       }
+
+***
+### Log In A User
+***
+
+Logs in a current user with valid credentials and return the current user's information.
+  * **Require Authentication**: false
+  * **Request**
+    * **Method**: POST
+    * **URL**: /login
+    * **Headers**:
+      * Content-Type: application/json
+    * **Body**:
+      {
+        "email": "Demo@aa.io",
+        "password": "password"
+      }
+  * **Successful Response**
+    * **Status Code**: 200
+    * **Headers**:
+      * Content-Type: application/json
+    * **Body**:
+      {
+        "id": 1,
+        "firstName": "Demo",
+        "lastName": "Lition",
+        "email": "Demo@aa.io",
+        "username": "Demo_lition",
+      }
+  * **Error Response**: Invalid credentials
+
+    * **Status Code**: 401
+
+    * **Headers**:
+
+      * Content-Type: application/json
+
+    ***Body**:
+
+      {
+        "message": "Invalid credentials",
+        "statusCode": 401
+      } 
+  * **Error response**: Body validation errors
+
+    * **Status Code**: 400
+
+    * **Headers**:
+
+      * Content-Type: application/json
+    * **Body**:
+
+      {
+        "message": "Validation error",
+        "statusCode": 400,
+        "errors": {
+          "email": "Email is required",
+          "password": "Password is required"
+        }
+      }
+
 ***
 ### **Get the Current User**
-
 ***
 
 Returns the information about the current user that is logged in.
@@ -240,7 +240,6 @@ Creates and returns a new Image
         }
 ***
 ### **Get all Images**
-
 ***
 
 Return all Images
@@ -369,6 +368,7 @@ Updates the caption and returns an updated Image
         }
 ***
 ### **Delete an Image**
+***
 Deletes an existing Image
   * **Require Auth**: True
   * **Request**:
