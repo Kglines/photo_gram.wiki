@@ -1,1 +1,1 @@
-Welcome to the photo_gram wiki!
+Welcome to the Photogram wiki!
