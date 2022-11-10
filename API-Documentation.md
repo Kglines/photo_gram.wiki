@@ -388,6 +388,39 @@ Deletes an existing Image
            statusCode: 404
          }
 ***
+### **Create a Comment based on Image Id**
+***
+  * **Require Auth**: True
+  * **Request**:
+    * **Method**: POST
+    * **URL**: /api/images/<imageId>/comment
+  * **Successful Response**: 200
+  * **Body**:
+        {
+           body: "Beautiful!"
+         }
+  * **Successful Response**: 200
+  * **Body**:
+       {
+          id: 1,
+          imageId: 1,
+          userId: 2,
+          body: "Beautiful!",
+          createdAt: 2022-11-11,
+          updatedAt: 2022-11-11
+        }
+  * **Error Response**: Body Validation Errors
+  * **StatusCode**: 400
+  * **Body**:
+        {
+           message: "Validation Error",
+           statusCode: 400,
+           errors: {
+              body: "Comment body is required"
+           }
+         }
+
+***
 ### **Get all Comments on an Image**
 ***
 Returns all comments on a specific image
